@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2024 AquaPurify-RL Research Team
+Copyright (c) 2024 Aranya Ghosh, Aritro Acharya, Adhip Mukhopadhyay
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,33 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-# Why MIT License?
-
-This project uses the MIT License for the following reasons:
-
-1. **Maximum Adoption**: MIT is the most permissive license, allowing anyone
-   (academic, commercial, government) to use, modify, and distribute the code.
-
-2. **Research Compatibility**: Aligns with MIT, NASA, and academic open-source
-   practices for maximum research reproducibility.
-
-3. **Commercial Friendly**: Companies can build water treatment products on top
-   of this research without complex licensing obligations.
-
-4. **UN/WHO Alignment**: Supports the UN Sustainable Development Goal 6
-   (Clean Water and Sanitation) by maximizing global accessibility.
-
-5. **Industry Standard**: Most AI/ML research repositories (PyTorch, TensorFlow,
-   Gymnasium, Stable-Baselines3) use MIT or Apache 2.0.
-
-# Apache 2.0 Alternative
-
-If patent protection is needed, switch to Apache 2.0 License which provides:
-- Explicit patent grant from contributors
-- Trademark protection
-- Attribution requirements preserved
-
-For a water utility or government deployment, Apache 2.0 may be preferred.
