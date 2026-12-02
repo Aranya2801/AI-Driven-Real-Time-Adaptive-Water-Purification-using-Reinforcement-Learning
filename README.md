@@ -30,7 +30,7 @@ This project was done at KIIT University, Bhubaneswar, by:
 
 | Name | Roll no. |
 |---|---|
-| Aranya Ghosh | |
+| Aranya Ghosh | 2006113 |
 | Aritro Acharya | 2006010 |
 | Adhip Mukhopadhyay | 2006303 |
 
