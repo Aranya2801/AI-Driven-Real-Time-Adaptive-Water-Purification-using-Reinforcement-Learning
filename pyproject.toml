@@ -34,3 +34,5 @@ packages = ["aquarl"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# check_env complains about the unbounded Box and the residual wrapper; both are on purpose
+filterwarnings = ["ignore::UserWarning:gymnasium.utils.env_checker"]

@@ -1,5 +1,7 @@
 # AI-Driven Real-Time Adaptive Water Purification using Reinforcement Learning
 
+[![tests](https://github.com/Aranya2801/AI-Driven-Real-Time-Adaptive-Water-Purification-using-Reinforcement-Learning/actions/workflows/tests.yml/badge.svg)](https://github.com/Aranya2801/AI-Driven-Real-Time-Adaptive-Water-Purification-using-Reinforcement-Learning/actions/workflows/tests.yml)
+
 Can an RL agent run the chemical dosing of a drinking water plant better than the
 usual rule-based control? We built a simulator of a small conventional treatment plant
 (coagulation, sand filtration, UV, chlorination), trained PPO and SAC agents on it, and
